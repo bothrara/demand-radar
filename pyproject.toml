@@ -1,0 +1,15 @@
+[project]
+name = "demand-radar"
+version = "0.1.0"
+description = "Which questions of IT professionals stay unanswered, and what makes an answer valued"
+requires-python = ">=3.11"
+dependencies = ["duckdb", "pandas", "pyarrow", "scikit-learn", "scipy", "statsmodels", "openpyxl", "python-pptx"]
+[project.optional-dependencies]
+dev = ["pytest", "formulas"]
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools]
+packages = ["radar"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,30 @@
+{
+ "forecast_error": {
+  "smoothed": 0.436,
+  "average of 4 quarters": 0.443,
+  "trend of 6 quarters": 0.48,
+  "same as last quarter": 0.485,
+  "same quarter last year": 0.562
+ },
+ "gap_stays": {
+  "2023-1 to 2023-2": 0.39,
+  "2023-2 to 2024-1": 0.39,
+  "2024-1 to 2024-2": 0.63,
+  "2024-2 to 2025-1": 0.48,
+  "2025-1 to 2025-2": 0.8
+ },
+ "questions_last_year": 3768,
+ "questions_year_before": 9832,
+ "unmet_last_year": 0.348,
+ "unmet_year_before": 0.397,
+ "change": [
+  -0.049,
+  -0.067,
+  -0.031
+ ],
+ "unmet_last_year_same_site_mix": 0.351,
+ "year_before_in_the_new_dump": {
+  "questions": 7891,
+  "unmet": 0.251
+ }
+}

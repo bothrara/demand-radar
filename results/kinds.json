@@ -1,0 +1,62 @@
+{
+ "do": {
+  "before": 4753,
+  "after": 878,
+  "change": -0.815,
+  "low": -0.842,
+  "high": -0.783,
+  "share_before": 0.297,
+  "share_after": 0.25,
+  "share_change": [
+   -0.047,
+   -0.09,
+   -0.003
+  ],
+  "unmet_after": 0.453
+ },
+ "fix": {
+  "before": 3739,
+  "after": 945,
+  "change": -0.747,
+  "low": -0.786,
+  "high": -0.702,
+  "share_before": 0.234,
+  "share_after": 0.27,
+  "share_change": [
+   0.036,
+   -0.006,
+   0.076
+  ],
+  "unmet_after": 0.483
+ },
+ "understand": {
+  "before": 4417,
+  "after": 912,
+  "change": -0.793,
+  "low": -0.819,
+  "high": -0.764,
+  "share_before": 0.276,
+  "share_after": 0.26,
+  "share_change": [
+   -0.016,
+   -0.053,
+   0.02
+  ],
+  "unmet_after": 0.266
+ },
+ "decide": {
+  "before": 3068,
+  "after": 770,
+  "change": -0.749,
+  "low": -0.788,
+  "high": -0.702,
+  "share_before": 0.192,
+  "share_after": 0.22,
+  "share_change": [
+   0.028,
+   -0.008,
+   0.062
+  ],
+  "unmet_after": 0.255
+ }
+}

@@ -1,0 +1,765 @@
+{
+ "topics": [
+  {
+   "topic": 0,
+   "name": "Other",
+   "words": [
+    "mongodb",
+    "cassandra",
+    "ai",
+    "tcp",
+    "clustering",
+    "algorithm",
+    "number",
+    "algorithms",
+    "llm",
+    "memory",
+    "nodes",
+    "chatgpt"
+   ],
+   "questions": 9825
+  },
+  {
+   "topic": 1,
+   "name": "Database schema design",
+   "words": [
+    "database-design",
+    "database",
+    "table",
+    "design",
+    "tables",
+    "schema",
+    "relationship",
+    "foreign",
+    "store",
+    "entity",
+    "erd",
+    "key"
+   ],
+   "questions": 2586
+  },
+  {
+   "topic": 2,
+   "name": "Language processing models",
+   "words": [
+    "nlp",
+    "transformer",
+    "text",
+    "bert",
+    "word",
+    "embeddings",
+    "words",
+    "model",
+    "embedding",
+    "natural-language-processing",
+    "sentence",
+    "word-embeddings"
+   ],
+   "questions": 3329
+  },
+  {
+   "topic": 3,
+   "name": "Database index performance",
+   "words": [
+    "index",
+    "query",
+    "table",
+    "indexes",
+    "postgresql",
+    "clustered",
+    "column",
+    "index-tuning",
+    "performance",
+    "scan",
+    "sql-server",
+    "rows"
+   ],
+   "questions": 2429
+  },
+  {
+   "topic": 4,
+   "name": "Machine learning foundations",
+   "words": [
+    "learning",
+    "machine-learning",
+    "machine",
+    "deep-learning",
+    "deep",
+    "model",
+    "models",
+    "ml",
+    "algorithms",
+    "ai",
+    "algorithm",
+    "training"
+   ],
+   "questions": 2907
+  },
+  {
+   "topic": 5,
+   "name": "Classification model accuracy",
+   "words": [
+    "classification",
+    "machine-learning",
+    "class",
+    "binary",
+    "model",
+    "dataset",
+    "classifier",
+    "accuracy",
+    "classes",
+    "multiclass-classification",
+    "class-imbalance",
+    "training"
+   ],
+   "questions": 2984
+  },
+  {
+   "topic": 6,
+   "name": "Network switches and routing",
+   "words": [
+    "cisco",
+    "switch",
+    "router",
+    "vlan",
+    "routing",
+    "switches",
+    "network",
+    "port",
+    "interface",
+    "routers",
+    "connected",
+    "bgp"
+   ],
+   "questions": 3174
+  },
+  {
+   "topic": 7,
+   "name": "Software testing practices",
+   "words": [
+    "test",
+    "testing",
+    "tests",
+    "unit",
+    "unit-testing",
+    "automated-testing",
+    "manual-testing",
+    "automation",
+    "integration",
+    "cases",
+    "tdd",
+    "automated"
+   ],
+   "questions": 2101
+  },
+  {
+   "topic": 8,
+   "name": "Password security",
+   "words": [
+    "password",
+    "passwords",
+    "hash",
+    "password-management",
+    "authentication",
+    "password-cracking",
+    "login",
+    "username",
+    "user",
+    "secure",
+    "salt",
+    "security"
+   ],
+   "questions": 2212
+  },
+  {
+   "topic": 9,
+   "name": "MySQL queries",
+   "words": [
+    "mysql",
+    "table",
+    "query",
+    "mysql-8.0",
+    "innodb",
+    "mysql-5.7",
+    "tables",
+    "select",
+    "column",
+    "rows",
+    "join",
+    "database"
+   ],
+   "questions": 5406
+  },
+  {
+   "topic": 10,
+   "name": "Web API design",
+   "words": [
+    "api",
+    "rest",
+    "api-design",
+    "request",
+    "endpoint",
+    "apis",
+    "client",
+    "microservices",
+    "application",
+    "web",
+    "backend",
+    "service"
+   ],
+   "questions": 2375
+  },
+  {
+   "topic": 11,
+   "name": "Time series forecasting",
+   "words": [
+    "time-series",
+    "series",
+    "time",
+    "lstm",
+    "forecasting",
+    "predict",
+    "prediction",
+    "model",
+    "rnn",
+    "forecast",
+    "dataset",
+    "multivariate"
+   ],
+   "questions": 1846
+  },
+  {
+   "topic": 12,
+   "name": "Loss and gradient math",
+   "words": [
+    "function",
+    "loss",
+    "functions",
+    "gradient",
+    "gradient-descent",
+    "loss-function",
+    "activation",
+    "descent",
+    "optimization",
+    "objective-functions",
+    "pytorch",
+    "backpropagation"
+   ],
+   "questions": 2567
+  },
+  {
+   "topic": 13,
+   "name": "Web login attacks",
+   "words": [
+    "xss",
+    "http",
+    "web",
+    "authentication",
+    "token",
+    "request",
+    "javascript",
+    "web-application",
+    "cookies",
+    "website",
+    "user",
+    "url"
+   ],
+   "questions": 4477
+  },
+  {
+   "topic": 14,
+   "name": "IP network addressing",
+   "words": [
+    "ip",
+    "address",
+    "network",
+    "addresses",
+    "ipv4",
+    "router",
+    "subnet",
+    "mac",
+    "nat",
+    "ipv6",
+    "ip-address",
+    "packet"
+   ],
+   "questions": 2490
+  },
+  {
+   "topic": 15,
+   "name": "Device and malware security",
+   "words": [
+    "security",
+    "malware",
+    "vpn",
+    "windows",
+    "android",
+    "device",
+    "wifi",
+    "network",
+    "phone",
+    "access",
+    "computer",
+    "linux"
+   ],
+   "questions": 5459
+  },
+  {
+   "topic": 16,
+   "name": "Python data analysis",
+   "words": [
+    "python",
+    "pandas",
+    "dataframe",
+    "scikit-learn",
+    "code",
+    "numpy",
+    "values",
+    "column",
+    "dataset",
+    "columns",
+    "plot",
+    "matplotlib"
+   ],
+   "questions": 3452
+  },
+  {
+   "topic": 17,
+   "name": "File handling problems",
+   "words": [
+    "file",
+    "files",
+    "csv",
+    "upload",
+    "directory",
+    "php",
+    "folder",
+    "malware",
+    "import",
+    "log",
+    "linux",
+    "command"
+   ],
+   "questions": 2879
+  },
+  {
+   "topic": 18,
+   "name": "Selenium browser automation",
+   "words": [
+    "selenium-webdriver",
+    "selenium",
+    "automated-testing",
+    "java",
+    "element",
+    "xpath",
+    "click",
+    "webdriver",
+    "page",
+    "testng",
+    "button",
+    "code"
+   ],
+   "questions": 1484
+  },
+  {
+   "topic": 19,
+   "name": "Database replication",
+   "words": [
+    "replication",
+    "master",
+    "slave",
+    "mysql",
+    "replica",
+    "server",
+    "postgresql",
+    "transactional-replication",
+    "subscriber",
+    "master-slave-replication",
+    "transactional",
+    "database"
+   ],
+   "questions": 1439
+  },
+  {
+   "topic": 20,
+   "name": "SQL Server failover",
+   "words": [
+    "availability-groups",
+    "availability",
+    "secondary",
+    "ag",
+    "sql-server",
+    "failover",
+    "group",
+    "primary",
+    "sql",
+    "node",
+    "replica",
+    "server"
+   ],
+   "questions": 1096
+  },
+  {
+   "topic": 21,
+   "name": "Oracle database administration",
+   "words": [
+    "oracle",
+    "oracle-12c",
+    "database",
+    "oracle-11g-r2",
+    "plsql",
+    "oracle-19c",
+    "sqlplus",
+    "table",
+    "error",
+    "sql",
+    "query",
+    "tablespace"
+   ],
+   "questions": 2386
+  },
+  {
+   "topic": 22,
+   "name": "Keras model training",
+   "words": [
+    "keras",
+    "tensorflow",
+    "model",
+    "deep-learning",
+    "training",
+    "cnn",
+    "accuracy",
+    "neural-network",
+    "loss",
+    "lstm",
+    "layer",
+    "python"
+   ],
+   "questions": 2376
+  },
+  {
+   "topic": 23,
+   "name": "Reinforcement learning",
+   "words": [
+    "reinforcement-learning",
+    "reinforcement",
+    "policy",
+    "learning",
+    "action",
+    "reward",
+    "q-learning",
+    "rl",
+    "agent",
+    "state",
+    "dqn",
+    "deep-rl"
+   ],
+   "questions": 2745
+  },
+  {
+   "topic": 24,
+   "name": "PostgreSQL queries and transactions",
+   "words": [
+    "postgresql",
+    "postgres",
+    "table",
+    "query",
+    "column",
+    "postgresql-performance",
+    "tables",
+    "rows",
+    "select",
+    "database",
+    "row",
+    "insert"
+   ],
+   "questions": 6890
+  },
+  {
+   "topic": 25,
+   "name": "Agile team management",
+   "words": [
+    "scrum",
+    "agile",
+    "team",
+    "sprint",
+    "stories",
+    "story",
+    "product",
+    "development",
+    "kanban",
+    "jira",
+    "backlog",
+    "project"
+   ],
+   "questions": 1458
+  },
+  {
+   "topic": 26,
+   "name": "Regression and feature selection",
+   "words": [
+    "regression",
+    "model",
+    "machine-learning",
+    "features",
+    "dataset",
+    "feature",
+    "training",
+    "scikit-learn",
+    "variables",
+    "linear",
+    "feature-selection",
+    "categorical"
+   ],
+   "questions": 5686
+  },
+  {
+   "topic": 27,
+   "name": "Email security and delivery",
+   "words": [
+    "email",
+    "emails",
+    "account",
+    "address",
+    "phishing",
+    "gmail",
+    "spam",
+    "mail",
+    "send",
+    "sent",
+    "email-spoofing",
+    "spf"
+   ],
+   "questions": 1273
+  },
+  {
+   "topic": 28,
+   "name": "Docker containers",
+   "words": [
+    "docker",
+    "container",
+    "containers",
+    "docker-compose",
+    "image",
+    "dockerfile",
+    "running",
+    "run",
+    "host",
+    "build",
+    "compose",
+    "nginx"
+   ],
+   "questions": 1324
+  },
+  {
+   "topic": 29,
+   "name": "Database backup and recovery",
+   "words": [
+    "backup",
+    "restore",
+    "database",
+    "backups",
+    "sql-server",
+    "server",
+    "sql",
+    "log",
+    "file",
+    "restoring",
+    "recovery",
+    "db"
+   ],
+   "questions": 1642
+  },
+  {
+   "topic": 30,
+   "name": "Kubernetes cluster operations",
+   "words": [
+    "kubernetes",
+    "pod",
+    "cluster",
+    "helm",
+    "pods",
+    "kubectl",
+    "k8s",
+    "deployment",
+    "ingress",
+    "eks",
+    "node",
+    "prometheus"
+   ],
+   "questions": 1002
+  },
+  {
+   "topic": 31,
+   "name": "Digital security certificates",
+   "words": [
+    "certificate",
+    "tls",
+    "certificates",
+    "ssl",
+    "ca",
+    "openssl",
+    "certificate-authority",
+    "client",
+    "key",
+    "server",
+    "cert",
+    "signed"
+   ],
+   "questions": 2094
+  },
+  {
+   "topic": 32,
+   "name": "SQL Server queries",
+   "words": [
+    "sql-server",
+    "table",
+    "query",
+    "column",
+    "t-sql",
+    "sql",
+    "rows",
+    "tables",
+    "select",
+    "columns",
+    "row",
+    "join"
+   ],
+   "questions": 5475
+  },
+  {
+   "topic": 33,
+   "name": "Encryption and key management",
+   "words": [
+    "encryption",
+    "key",
+    "encrypted",
+    "keys",
+    "private",
+    "encrypt",
+    "public",
+    "decrypt",
+    "cryptography",
+    "rsa",
+    "aes",
+    "secure"
+   ],
+   "questions": 2735
+  },
+  {
+   "topic": 34,
+   "name": "Object-oriented software design",
+   "words": [
+    "design",
+    "class",
+    "architecture",
+    "design-patterns",
+    "object-oriented",
+    "domain-driven-design",
+    "pattern",
+    "object",
+    "object-oriented-design",
+    "java",
+    "classes",
+    "method"
+   ],
+   "questions": 4985
+  },
+  {
+   "topic": 35,
+   "name": "SQL Server administration",
+   "words": [
+    "sql",
+    "server",
+    "sql-server",
+    "database",
+    "azure",
+    "ssms",
+    "sql-server-2019",
+    "sql-server-2016",
+    "instance",
+    "databases",
+    "error",
+    "microsoft"
+   ],
+   "questions": 5628
+  },
+  {
+   "topic": 36,
+   "name": "Neural network fundamentals",
+   "words": [
+    "neural",
+    "network",
+    "neural-networks",
+    "networks",
+    "neural-network",
+    "layer",
+    "deep-learning",
+    "input",
+    "layers",
+    "training",
+    "weights",
+    "output"
+   ],
+   "questions": 3181
+  },
+  {
+   "topic": 37,
+   "name": "Code delivery pipelines",
+   "words": [
+    "project",
+    "git",
+    "jenkins",
+    "pipeline",
+    "branch",
+    "devops",
+    "azure",
+    "build",
+    "github",
+    "azure-devops",
+    "projects",
+    "gitlab"
+   ],
+   "questions": 2653
+  },
+  {
+   "topic": 38,
+   "name": "MariaDB operations",
+   "words": [
+    "mariadb",
+    "mysql",
+    "table",
+    "innodb",
+    "galera",
+    "query",
+    "database",
+    "error",
+    "tables",
+    "mariadb-10.3",
+    "mysqldump",
+    "select"
+   ],
+   "questions": 1756
+  },
+  {
+   "topic": 39,
+   "name": "Image recognition models",
+   "words": [
+    "image",
+    "images",
+    "cnn",
+    "computer-vision",
+    "deep-learning",
+    "convolutional-neural-networks",
+    "object-detection",
+    "model",
+    "detection",
+    "training",
+    "object",
+    "dataset"
+   ],
+   "questions": 3091
+  }
+ ],
+ "agreement_between_runs": 0.81
+}
